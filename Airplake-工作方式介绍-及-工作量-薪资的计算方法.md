@@ -9,6 +9,12 @@
 **issue创建 -> issue被领取开发 -> issue code review -> issue Staging -> issue QA测试 -> issue上线**
 
 ### Issue组成
-Issue 主要由 任务标题，任务描述，任务标签 和 留言组成
+Issue 主要由 任务标题，User Story, Acceptance Criteria，任务标签 和 留言组成
 
-标题命名需要让其他成员和直接的了解这个issue的类型，功能板块和任务目标。
+- issue的标题最好以[标题类型]开始，比如：[页面]，[API]，[文档]，[数据库]等，让接受任务的开发人员能够快速定位任务。
+- 一个详细的User Story通过“如果我是[Role]，我需要[功能，需求描述，需求达到的效果]”的结构来描述任务目标。
+- 通过Acceptance Criteria来表述任务的各个细节。
+- 通过Issue Label来表示任务类型，进度，优先级等等。
+- issue的最后加上该任务的预估的价值（工时和难度）。
+
+Check this example issue for more details [Airplake Issue Sample](https://github.com/airplake/home/issues/1)
