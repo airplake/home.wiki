@@ -18,3 +18,8 @@ Issue 主要由 任务标题，User Story, Acceptance Criteria，任务标签 �
 - issue的最后加上该任务的预估的价值（工时和难度）。
 
 Check this example issue for more details [Airplake Issue Sample](https://github.com/airplake/home/issues/1)
+
+### 工时计算
+为了保证工资分配的公平性，以让远程开发成员能够专注开心的开发项目，不要为工资奖励所困扰，Airplake使用积分制的方法来计算工资。刚才提到，通常一个开发性的任务会被封装成一个issue，封装的时候也会给这个issue预估一个**价值积分**，当这个任务完成以后，对应的开发人员可以获得相应的credits。正常来说，我们会每周或者每两周（取决于项目的密度）结算一次工资，结算的时候我们会按照 **工资 = credits X 基数工资** 的基本公式来结算，当然有时候视工作的而外表现，强度，技术提升，对社区的贡献等也会有**额外的积分奖励**。
+
+
