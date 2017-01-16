@@ -1,7 +1,7 @@
 在Airplake规则中，标签的使用是十分重要的一环。每一个会员在具体的任务中都可能担任不同的角色，项目管理，前端，后端开发，code reviewer，QA测试，DevOps。我们要求每一个环节的角色都要积极地按照规则更新任务状态，并且在更新状态以后通知下一个角色直到任务顺利上线，验收，结束关闭。
 
 ## Labels的使用
-Labels主要分为Priority「优先级」，Type：「任务类型」，Status：「任务状态」几个类型。
+Labels主要分为Priority「优先级」，Type：「任务类型」，Status：「任务状态」几个类型。[Check this link for all label details](https://github.com/airplake/home/labels)
 
 ### Priority 「优先级」
 ![](https://cloud.githubusercontent.com/assets/7462849/21970604/e27092fa-dbe2-11e6-85a8-b81c293b8962.png)
