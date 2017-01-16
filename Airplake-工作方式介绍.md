@@ -16,6 +16,9 @@ Issue 主要由 任务标题，User Story, Acceptance Criteria，任务标签 �
 - 通过Issue Label来表示任务类型，进度，优先级等等。
 - issue的最后加上该任务的预估的价值（工时和难度）。
 
+这是最终的效果：
+![](https://cloud.githubusercontent.com/assets/7462849/21970677/bfb02f7c-dbe3-11e6-8cde-fed544337c28.png)
+
 Check this example issue for more details [Airplake Issue Sample](https://github.com/airplake/home/issues/1)
 
 ### 工时计算
