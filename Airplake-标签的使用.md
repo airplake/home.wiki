@@ -11,3 +11,6 @@ Labels主要分为Priority「优先级」，Type：「任务类型」，Status�
 
 ### Type 「任务类型」
 ![](https://cloud.githubusercontent.com/assets/7462849/21970613/fd9357e8-dbe2-11e6-83a5-f657bb4d56b7.png)
+
+这是最终希望在每个issue里看到的标签内容：
+![](https://cloud.githubusercontent.com/assets/7462849/21970685/cf52abb2-dbe3-11e6-9f8c-edac7eda076c.png)
